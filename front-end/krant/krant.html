@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Schrijf je in voor de lokale krant uit Purmerend en blijf op de hoogte van nieuws uit jouw gemeente.">
+    <title>De krant | Gemeente Purmerend</title>
+    <link rel="icon" href="../assets/img/Gemeente_Purmerend.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/krant.css">
+    <script src="../assets/js/navigation.js" defer></script>
+    <script src="../assets/js/krant.js" defer></script>
+</head>
+<body>
+    <a class="overslaan-naar-inhoud" href="#main">Ga naar de inhoud</a>
+    <header class="pagina-kop">
+        <div class="inhoudsbreedte kop-inhoud">
+            <a class="gemeentelogo" href="../homepage/Homepage.html" aria-label="Gemeente Purmerend - home">
+                <img src="../assets/img/Gemeente_Purmerend.svg" alt="Gemeente Purmerend">
+            </a>
+            <button class="menu-knop" type="button" aria-expanded="false" aria-controls="main-navigation">
+                <span class="menu-knop-lijnen" aria-hidden="true"></span>
+                <span class="menu-knop-tekst">Menu</span>
+            </button>
+            <nav class="hoofdnavigatie" id="main-navigation" aria-label="Hoofdnavigatie">
+                <a href="../homepage/Homepage.html">Home</a>
+                <a href="../diensten/diensten.html">Diensten</a>
+                <a href="../projecten/projecten.html">Projecten</a>
+                <a class="actief" href="krant.html" aria-current="page">De krant</a>
+                <a href="../Nieuws/nieuw.html">Nieuws</a>
+                <a href="../contact/contact.html">Contact</a>
+                <a class="navigatie-knop" href="../melding/melding.html">Melding</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="krant-pagina">
+        <section class="pagina-banner krant-banner">
+            <div class="inhoudsbreedte">
+                <nav class="kruimelpad" aria-label="Broodkruimelpad">
+                    <a href="../homepage/Homepage.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">De krant</span>
+                </nav>
+                <p class="bovenkop">Dichtbij en betrokken</p>
+                <h1>Purmerend bij jou op de mat</h1>
+                <p>Lees verhalen, nieuws en ontwikkelingen uit jouw gemeente. Laat hieronder weten dat je de lokale krant wilt ontvangen.</p>
+            </div>
+        </section>
+
+        <section class="inhoudsbreedte krant-inhoud">
+            <div class="krant-informatie">
+                <p class="bovenkop">Blijf verbonden met je buurt</p>
+                <h2>Het nieuws uit Purmerend, gewoon thuis</h2>
+                <p>Met de lokale krant blijf je op de hoogte van wat er in Purmerend gebeurt en van onderwerpen die inwoners raken.</p>
+                <ul class="voordelenlijst">
+                    <li>Nieuws en verhalen uit Purmerend</li>
+                    <li>Informatie over plannen en ontwikkelingen</li>
+                    <li>Een kijkje in wat er speelt in jouw buurt</li>
+                </ul>
+                <div class="krant-beeld" aria-hidden="true">
+                    <div class="krant-beeld-kop">PURMEREND <span>•</span> SAMEN IN BEELD</div>
+                    <div class="krant-beeld-titel">Nieuws van<br>dichtbij.</div>
+                    <div class="krant-beeld-lijnen"><i></i><i></i><i></i><i></i></div>
+                    <div class="krant-beeld-stempel">JOUW<br>GEMEENTE</div>
+                </div>
+            </div>
+
+            <div class="inschrijfkaart">
+                <p class="bovenkop">Inschrijven</p>
+                <h2>Ontvang de lokale krant</h2>
+                <p class="formulier-introductie">Vul je gegevens in. Velden met een * zijn verplicht.</p>
+                <div class="demo-melding" role="note">Dit is een voorbeeldformulier. Je gegevens worden nog niet verstuurd of opgeslagen.</div>
+                <form id="newspaper-signup">
+                    <div class="formulier-veld">
+                        <label for="full-name">Voor- en achternaam <span aria-hidden="true">*</span></label>
+                        <input id="full-name" name="name" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="formulier-veld">
+                        <label for="email">E-mailadres <span aria-hidden="true">*</span></label>
+                        <input id="email" name="email" type="email" autocomplete="email" required>
+                    </div>
+                    <div class="formulier-rij">
+                        <div class="formulier-veld">
+                            <label for="postcode">Postcode <span aria-hidden="true">*</span></label>
+                            <input id="postcode" name="postal-code" type="text" autocomplete="postal-code" placeholder="1441 AB" required>
+                        </div>
+                        <div class="formulier-veld">
+                            <label for="house-number">Huisnummer <span aria-hidden="true">*</span></label>
+                            <input id="house-number" name="house-number" type="text" autocomplete="address-line2" required>
+                        </div>
+                    </div>
+                    <div class="formulier-veld">
+                        <label for="format">Hoe wil je de krant ontvangen?</label>
+                        <select id="format" name="format">
+                            <option value="paper">Papieren krant</option>
+                            <option value="digital">Digitale editie</option>
+                        </select>
+                    </div>
+                    <button class="knop knop-groen inschrijfknop" type="submit">Inschrijven <span aria-hidden="true">→</span></button>
+                    <p class="formulier-status" id="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="krant-vragen">
+            <div class="inhoudsbreedte krant-vragen-inhoud">
+                <div>
+                    <p class="bovenkop">Nog vragen?</p>
+                    <h2>We helpen je graag verder</h2>
+                </div>
+                <p>Heb je een vraag over de lokale krant? Neem contact op met de gemeente, dan helpen we je verder.</p>
+                <a class="tekstlink" href="../contact/contact.html">Naar contact <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pagina-voet">
+        <div class="inhoudsbreedte voet-hoofd">
+            <a class="voet-logo" href="../homepage/Homepage.html">Gemeente Purmerend</a>
+            <div class="voet-kolommen">
+                <div><h2>Contact</h2><p>Purmersteenweg 42<br>1441 DM Purmerend</p><a href="tel:+31299452452">0299 452 452</a></div>
+                <div><h2>Snel naar</h2><a href="../diensten/diensten.html">Diensten</a><a href="../Nieuws/nieuw.html">Nieuws</a><a href="krant.html">De krant</a></div>
+                <div><h2>Hulp nodig?</h2><a href="../melding/melding.html">Melding doen</a></div>
+            </div>
+        </div>
+        <div class="voet-onder"><div class="inhoudsbreedte">© Gemeente Purmerend</div></div>
+    </footer>
+</body>
+</html>

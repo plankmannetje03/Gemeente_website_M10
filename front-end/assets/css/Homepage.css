@@ -1,0 +1,313 @@
+.startpagina-banner {
+    position: relative;
+    display: flex;
+    min-height: 490px;
+    align-items: center;
+    overflow: hidden;
+    color: var(--white);
+    background-color: var(--blue);
+    background-image: linear-gradient(90deg, rgb(0 34 61 / 85%) 0%, rgb(0 45 74 / 60%) 48%, rgb(0 44 72 / 12%) 100%), url("https://purmerend.nl/sites/default/files/styles/banner/public/2025-09/home-sfeer.jpg.webp?h=ab57bc9d&itok=HZxzmFk");
+    background-position: center;
+    background-size: cover;
+}
+
+.banner-inhoud {
+    position: relative;
+    z-index: 1;
+    padding-block: 76px;
+}
+
+.startpagina-banner .bovenkop {
+    color: #a9e3d2;
+}
+
+.startpagina-banner h1 {
+    max-width: 700px;
+    margin: 0 0 16px;
+    font-size: clamp(44px, 6vw, 72px);
+    line-height: 1.02;
+    letter-spacing: -2px;
+}
+
+.banner-introductie {
+    max-width: 560px;
+    margin: 0;
+    color: #f1f5f7;
+    font-size: 19px;
+}
+
+.banner-knoppen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.banner-bijschrift {
+    position: absolute;
+    right: 22px;
+    bottom: 16px;
+    color: rgb(255 255 255 / 76%);
+    font-size: 11px;
+}
+
+.snelkeuze-sectie {
+    padding-block: 78px 84px;
+}
+
+.sectie-kop {
+    margin-bottom: 28px;
+}
+
+.sectie-kop h2,
+.nieuws-indeling h2,
+.krant-promotie h2 {
+    margin: 0;
+    color: var(--blue);
+    font-size: clamp(29px, 3.5vw, 40px);
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+}
+
+.snelkeuze-raster {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.snelkeuze-kaart {
+    display: grid;
+    min-height: 112px;
+    grid-template-columns: 48px 1fr 20px;
+    align-items: center;
+    gap: 16px;
+    padding: 21px 22px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    color: var(--ink);
+    background: var(--white);
+    text-decoration: none;
+    transition: border-color 140ms ease, box-shadow 140ms ease, transform 140ms ease;
+}
+
+.snelkeuze-kaart:hover {
+    transform: translateY(-2px);
+    border-color: var(--green);
+    color: var(--ink);
+    box-shadow: 0 9px 24px rgb(0 54 95 / 9%);
+}
+
+.snelkeuze-nummer {
+    display: grid;
+    width: 45px;
+    height: 45px;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--green);
+    background: #e7f3ef;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.snelkeuze-kaart strong,
+.snelkeuze-kaart small {
+    display: block;
+}
+
+.snelkeuze-kaart strong {
+    color: var(--blue);
+    font-size: 17px;
+}
+
+.snelkeuze-kaart small {
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.kaart-pijl {
+    color: var(--green);
+    font-size: 20px;
+}
+
+.nieuws-sectie {
+    padding-block: 70px;
+    background: var(--surface);
+}
+
+.nieuws-indeling {
+    display: flex;
+    min-height: 220px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.nieuws-indeling>div:first-child {
+    max-width: 580px;
+}
+
+.nieuws-indeling h2 {
+    margin-bottom: 12px;
+}
+
+.nieuws-indeling p:not(.bovenkop) {
+    max-width: 500px;
+    margin: 0 0 20px;
+    color: var(--muted);
+}
+
+.nieuws-notitie {
+    display: flex;
+    width: 260px;
+    height: 190px;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    transform: rotate(3deg);
+    border-radius: 5px;
+    color: var(--white);
+    background: var(--green);
+    font-size: 17px;
+    line-height: 1.25;
+    box-shadow: 12px 14px 0 #dce8e4;
+}
+
+.nieuws-notitie-letter {
+    color: #b7e5d7;
+    font-size: 74px;
+    font-weight: 900;
+}
+
+.nieuws-notitie strong {
+    font-size: 22px;
+}
+
+.krant-promotie {
+    display: grid;
+    min-height: 360px;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 40px;
+    padding-block: 68px;
+}
+
+.krant-promotie-tekst {
+    max-width: 570px;
+}
+
+.krant-promotie h2 {
+    margin-bottom: 14px;
+}
+
+.krant-promotie-tekst>p:not(.bovenkop) {
+    margin: 0 0 24px;
+    color: var(--muted);
+}
+
+.krant-illustratie {
+    position: relative;
+    display: grid;
+    min-height: 240px;
+    place-items: center;
+}
+
+.krant-vel {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    width: 190px;
+    height: 235px;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    transform: rotate(6deg);
+    border: 1px solid #d5dfe5;
+    background: var(--white);
+    box-shadow: 0 16px 35px rgb(0 54 95 / 15%);
+}
+
+.krant-vel::before {
+    width: 100%;
+    height: 46px;
+    background: var(--green);
+    content: "";
+}
+
+.krant-vel span {
+    height: 5px;
+    background: #dfe5e9;
+}
+
+.krant-vel span:nth-of-type(2) {
+    width: 75%;
+}
+
+.krant-vel span:nth-of-type(3) {
+    width: 90%;
+}
+
+.krant-vel span:nth-of-type(4) {
+    width: 62%;
+}
+
+.krant-cirkel {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: #e7f3ef;
+}
+
+@media (max-width: 700px) {
+    .startpagina-banner {
+        min-height: 520px;
+        background-position: 58% center;
+    }
+
+    .banner-inhoud {
+        padding-block: 62px;
+    }
+
+    .startpagina-banner h1 {
+        font-size: 48px;
+    }
+
+    .banner-introductie {
+        font-size: 17px;
+    }
+
+    .snelkeuze-sectie {
+        padding-block: 54px;
+    }
+
+    .snelkeuze-raster {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .snelkeuze-kaart {
+        min-height: 96px;
+        padding: 16px;
+    }
+
+    .nieuws-indeling {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .nieuws-notitie {
+        align-self: center;
+    }
+
+    .krant-promotie {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding-block: 52px;
+    }
+
+    .krant-illustratie {
+        min-height: 245px;
+    }
+}

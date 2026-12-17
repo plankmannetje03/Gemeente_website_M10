@@ -1,0 +1,132 @@
+.contact-inhoud {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.8fr);
+    gap: 72px;
+    padding-block: 76px 84px;
+}
+
+.contact-introductie {
+    align-self: start;
+    position: sticky;
+    top: 30px;
+}
+
+.contact-introductie h2,
+.contact-hulp h2 {
+    margin: 0 0 14px;
+    color: var(--blue);
+    font-size: clamp(28px, 3.2vw, 36px);
+    line-height: 1.18;
+    letter-spacing: -0.7px;
+}
+
+.contact-introductie>p:not(.bovenkop) {
+    margin: 0 0 20px;
+    color: var(--muted);
+}
+
+.contact-kaarten {
+    display: grid;
+    gap: 14px;
+}
+
+.contact-kaart {
+    padding: 25px 28px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: var(--white);
+}
+
+.contact-kaart-icoon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    margin-bottom: 14px;
+    border-radius: 50%;
+    color: var(--green);
+    background: #e7f3ef;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.contact-kaart h3 {
+    margin: 0 0 5px;
+    color: var(--blue);
+    font-size: 20px;
+}
+
+.contact-kaart p {
+    max-width: 560px;
+    margin: 0 0 10px;
+    color: var(--muted);
+}
+
+.contact-gegevens {
+    display: inline-block;
+    margin-bottom: 3px;
+    color: var(--green);
+    font-size: 18px;
+    font-weight: 700;
+    text-underline-offset: 4px;
+}
+
+.contact-kaart small {
+    display: block;
+    color: var(--muted);
+}
+
+.contact-kaart address {
+    margin: 8px 0 14px;
+    color: var(--ink);
+    font-style: normal;
+}
+
+.contact-hulp {
+    padding-block: 54px;
+    background: var(--surface);
+}
+
+.contact-hulp-inhoud {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.contact-hulp-inhoud>div {
+    max-width: 670px;
+}
+
+.contact-hulp h2 {
+    margin-bottom: 8px;
+}
+
+.contact-hulp p:not(.bovenkop) {
+    margin: 0;
+    color: var(--muted);
+}
+
+@media (max-width: 800px) {
+    .contact-inhoud {
+        grid-template-columns: 1fr;
+        gap: 34px;
+        padding-block: 52px;
+    }
+
+    .contact-introductie {
+        position: static;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-hulp-inhoud {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-kaart {
+        padding: 22px;
+    }
+}

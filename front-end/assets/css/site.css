@@ -1,0 +1,162 @@
+:root {
+    color-scheme: light;
+    --blue: #00365f;
+    --blue-bright: #005a9b;
+    --green: #007c57;
+    --green-bright: #00a584;
+    --ink: #17364b;
+    --muted: #526878;
+    --surface: #f4f5f6;
+    --line: #d9e0e5;
+    --white: #fff;
+    --content-width: 1160px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+a { color: var(--blue); }
+a:hover { color: var(--green); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 3px solid #e4a927;
+    outline-offset: 3px;
+}
+.inhoudsbreedte { width: min(var(--content-width), calc(100% - 48px)); margin-inline: auto; }
+.overslaan-naar-inhoud {
+    position: absolute;
+    z-index: 20;
+    top: 8px;
+    left: 8px;
+    padding: 10px 16px;
+    transform: translateY(-160%);
+    color: var(--white);
+    background: var(--blue);
+}
+.overslaan-naar-inhoud:focus { transform: translateY(0); }
+.pagina-kop { position: relative; z-index: 5; background: var(--white); box-shadow: 0 3px 14px rgb(0 35 60 / 8%); }
+.kop-inhoud { display: flex; min-height: 102px; align-items: center; justify-content: space-between; gap: 30px; }
+.gemeentelogo { display: inline-flex; flex: 0 0 auto; align-items: center; }
+.gemeentelogo img { display: block; width: 184px; height: auto; }
+.hoofdnavigatie { display: flex; align-items: center; justify-content: flex-end; gap: clamp(12px, 1.7vw, 25px); }
+.hoofdnavigatie a {
+    position: relative;
+    padding: 12px 0;
+    color: var(--blue);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.hoofdnavigatie a:hover, .hoofdnavigatie a.actief { color: var(--green); }
+.hoofdnavigatie a.actief::after {
+    position: absolute;
+    right: 0;
+    bottom: 4px;
+    left: 0;
+    height: 2px;
+    background: var(--green);
+    content: "";
+}
+.hoofdnavigatie a.navigatie-knop { padding: 10px 15px; border-radius: 4px; color: var(--white); background: var(--green); }
+.hoofdnavigatie a.navigatie-knop:hover, .hoofdnavigatie a.navigatie-knop.actief { color: var(--white); background: var(--blue); }
+.hoofdnavigatie a.navigatie-knop.actief::after { display: none; }
+.menu-knop { display: none; }
+.pagina-banner { padding: 25px 0 72px; color: var(--blue); background: var(--surface); }
+.pagina-banner h1 {
+    max-width: 760px;
+    margin: 25px 0 12px;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+}
+.pagina-banner > .inhoudsbreedte > p:last-child { max-width: 650px; margin: 0; color: var(--muted); font-size: 18px; }
+.kruimelpad { display: flex; align-items: center; gap: 10px; color: #617189; font-size: 13px; }
+.kruimelpad a { color: var(--blue); text-decoration: none; }
+.kruimelpad a:hover { color: var(--green); text-decoration: underline; }
+.bovenkop { margin: 0 0 10px; color: var(--green); font-size: 12px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
+.knop {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 11px 20px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+.knop-groen { color: var(--white); background: var(--green); }
+.knop-groen:hover { color: var(--white); background: var(--blue); }
+.knop-blauw { color: var(--white); background: var(--blue); }
+.knop-blauw:hover { color: var(--white); background: var(--green); }
+.knop-omlijnd { border-color: var(--white); color: var(--white); background: transparent; }
+.knop-omlijnd:hover { border-color: var(--white); color: var(--blue); background: var(--white); }
+.tekstlink { display: inline-flex; align-items: center; gap: 9px; color: var(--green); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.tekstlink:hover { color: var(--blue); }
+.pagina-voet { color: var(--white); background: var(--blue); }
+.voet-hoofd { display: grid; grid-template-columns: minmax(200px, 1fr) 2fr; gap: 60px; padding-block: 52px; }
+.voet-logo { align-self: start; color: var(--white); font-size: 21px; font-weight: 800; text-decoration: none; }
+.voet-logo:hover, .voet-kolommen a:hover { color: #b7e5d7; }
+.voet-kolommen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.voet-kolommen h2 { margin: 0 0 12px; font-size: 15px; }
+.voet-kolommen p { margin: 0 0 10px; color: #e2ebf0; font-size: 14px; }
+.voet-kolommen a { display: block; width: fit-content; margin: 5px 0; color: var(--white); font-size: 14px; text-decoration: none; }
+.voet-onder { padding: 13px 0; border-top: 1px solid rgb(255 255 255 / 18%); color: #d9e4eb; font-size: 13px; }
+
+@media (max-width: 1050px) {
+    .kop-inhoud { min-height: 90px; }
+    .gemeentelogo img { width: 155px; }
+    .hoofdnavigatie { gap: 12px; }
+    .hoofdnavigatie a { font-size: 13px; }
+}
+@media (max-width: 860px) {
+    .kop-inhoud { min-height: 82px; flex-wrap: wrap; gap: 0; }
+    .menu-knop {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 0 10px 12px;
+        border: 0;
+        color: var(--blue);
+        background: transparent;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+    }
+    .menu-knop-lijnen, .menu-knop-lijnen::before, .menu-knop-lijnen::after { display: block; width: 21px; height: 2px; background: currentColor; }
+    .menu-knop-lijnen { position: relative; }
+    .menu-knop-lijnen::before, .menu-knop-lijnen::after { position: absolute; left: 0; content: ""; }
+    .menu-knop-lijnen::before { top: -7px; }
+    .menu-knop-lijnen::after { top: 7px; }
+    .hoofdnavigatie { display: none; width: 100%; align-items: stretch; flex-direction: column; gap: 0; padding: 0 0 14px; }
+    .hoofdnavigatie.geopend { display: flex; }
+    .hoofdnavigatie a { padding: 10px 4px; border-top: 1px solid var(--line); font-size: 15px; }
+    .hoofdnavigatie a.actief::after { display: none; }
+    .hoofdnavigatie a.navigatie-knop { width: fit-content; margin-top: 8px; padding: 8px 14px; border: 0; }
+    .voet-hoofd { grid-template-columns: 1fr; gap: 25px; }
+}
+@media (max-width: 600px) {
+    .inhoudsbreedte { width: min(var(--content-width), calc(100% - 36px)); }
+    .gemeentelogo img { width: 140px; }
+    .pagina-banner { padding: 20px 0 48px; }
+    .pagina-banner h1 { margin-top: 20px; font-size: 38px; }
+    .pagina-banner > .inhoudsbreedte > p:last-child { font-size: 16px; }
+    .voet-kolommen { grid-template-columns: 1fr 1fr; gap: 24px 18px; }
+    .voet-kolommen > div:first-child { grid-column: 1 / -1; }
+    .voet-hoofd { padding-block: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; }
+}

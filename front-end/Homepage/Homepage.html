@@ -1,11 +1,134 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
+    <meta name="description" content="Welkom op de website van gemeente Purmerend. Vind gemeentelijke diensten, het laatste nieuws en contactinformatie.">
+    <title>Gemeente Purmerend | Samen maken we Purmerend</title>
+    <link rel="icon" href="../assets/img/Gemeente_Purmerend.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="../assets/css/Homepage.css">
+    <script src="../assets/js/navigation.js" defer></script>
 </head>
 <body>
-    
+    <a class="overslaan-naar-inhoud" href="#main">Ga naar de inhoud</a>
+    <header class="pagina-kop">
+        <div class="inhoudsbreedte kop-inhoud">
+            <a class="gemeentelogo" href="Homepage.html" aria-label="Gemeente Purmerend - home">
+                <img src="../assets/img/Gemeente_Purmerend.svg" alt="Gemeente Purmerend">
+            </a>
+            <button class="menu-knop" type="button" aria-expanded="false" aria-controls="main-navigation">
+                <span class="menu-knop-lijnen" aria-hidden="true"></span>
+                <span class="menu-knop-tekst">Menu</span>
+            </button>
+            <nav class="hoofdnavigatie" id="main-navigation" aria-label="Hoofdnavigatie">
+                <a class="actief" href="Homepage.html" aria-current="page">Home</a>
+                <a href="../diensten/diensten.html">Diensten</a>
+                <a href="../projecten/projecten.html">Projecten</a>
+                <a href="../krant/krant.html">De krant</a>
+                <a href="../Nieuws/nieuw.html">Nieuws</a>
+                <a href="../contact/contact.html">Contact</a>
+                <a class="navigatie-knop" href="../melding/melding.html">Melding</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="startpagina-banner">
+            <div class="inhoudsbreedte banner-inhoud">
+                <p class="bovenkop">Welkom in Purmerend</p>
+                <h1>Samen maken we Purmerend</h1>
+                <p class="banner-introductie">Een fijne plek om te wonen, werken en leven. Hier vind je snel wat je bij de gemeente wilt regelen.</p>
+                <div class="banner-knoppen">
+                    <a class="knop knop-groen" href="../diensten/diensten.html">Bekijk onze diensten <span aria-hidden="true">→</span></a>
+                    <a class="knop knop-omlijnd" href="../contact/contact.html">Neem contact op</a>
+                </div>
+            </div>
+            <div class="banner-bijschrift">Gemeente Purmerend</div>
+        </section>
+
+        <section class="snelkeuze-sectie inhoudsbreedte" aria-labelledby="quick-title">
+            <div class="sectie-kop">
+                <p class="bovenkop">Snel naar</p>
+                <h2 id="quick-title">Waar ben je naar op zoek?</h2>
+            </div>
+            <div class="snelkeuze-raster">
+                <a class="snelkeuze-kaart" href="../diensten/diensten.html">
+                    <span class="snelkeuze-nummer" aria-hidden="true">01</span>
+                    <span><strong>Afval en recycling</strong><small>Alles over afvalinzameling</small></span>
+                    <span class="kaart-pijl" aria-hidden="true">↗</span>
+                </a>
+                <a class="snelkeuze-kaart" href="../diensten/diensten.html">
+                    <span class="snelkeuze-nummer" aria-hidden="true">02</span>
+                    <span><strong>Paspoort en ID-kaart</strong><small>Vraag een reisdocument aan</small></span>
+                    <span class="kaart-pijl" aria-hidden="true">↗</span>
+                </a>
+                <a class="snelkeuze-kaart" href="../melding/melding.html">
+                    <span class="snelkeuze-nummer" aria-hidden="true">03</span>
+                    <span><strong>Melding doen</strong><small>Geef iets door aan de gemeente</small></span>
+                    <span class="kaart-pijl" aria-hidden="true">↗</span>
+                </a>
+                <a class="snelkeuze-kaart" href="../contact/contact.html">
+                    <span class="snelkeuze-nummer" aria-hidden="true">04</span>
+                    <span><strong>Contact</strong><small>We helpen je graag verder</small></span>
+                    <span class="kaart-pijl" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="nieuws-sectie">
+            <div class="inhoudsbreedte nieuws-indeling">
+                <div>
+                    <p class="bovenkop">Blijf op de hoogte</p>
+                    <h2>Nieuws uit Purmerend</h2>
+                    <p>Lees wat er speelt in onze gemeente en ontdek nieuws, updates en verhalen uit de buurt.</p>
+                    <a class="tekstlink" href="../Nieuws/nieuw.html">Bekijk al het nieuws <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="nieuws-notitie" aria-hidden="true">
+                    <span class="nieuws-notitie-letter">P</span>
+                    <span>Purmerend<br><strong>in beweging</strong></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="krant-promotie inhoudsbreedte">
+            <div class="krant-promotie-tekst">
+                <p class="bovenkop">Uit jouw gemeente</p>
+                <h2>Het nieuws uit Purmerend bij jou thuis</h2>
+                <p>Blijf op de hoogte van wat er in Purmerend gebeurt. Bekijk hoe je je kunt inschrijven voor de lokale krant.</p>
+                <a class="knop knop-blauw" href="../krant/krant.html">Meer over de krant <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="krant-illustratie" aria-hidden="true">
+                <span class="krant-vel"><span></span><span></span><span></span><span></span></span>
+                <span class="krant-cirkel"></span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pagina-voet">
+        <div class="inhoudsbreedte voet-hoofd">
+            <a class="voet-logo" href="Homepage.html">Gemeente Purmerend</a>
+            <div class="voet-kolommen">
+                <div>
+                    <h2>Contact</h2>
+                    <p>Purmersteenweg 42<br>1441 DM Purmerend</p>
+                    <a href="tel:+31299452452">0299 452 452</a>
+                </div>
+                <div>
+                    <h2>Snel naar</h2>
+                    <a href="../diensten/diensten.html">Diensten</a>
+                    <a href="../Nieuws/nieuw.html">Nieuws</a>
+                    <a href="../krant/krant.html">De krant</a>
+                </div>
+                <div>
+                    <h2>Hulp nodig?</h2>
+                    <a href="../melding/melding.html">Melding doen</a>
+                </div>
+            </div>
+        </div>
+        <div class="voet-onder">
+            <div class="inhoudsbreedte">Gemeente Purmerend</div>
+        </div>
+    </footer>
 </body>
 </html>
